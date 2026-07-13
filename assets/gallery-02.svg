@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 820" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait media placeholder</title>
+  <desc id="desc">Tall abstract placeholder with warm center glow.</desc>
+  <rect width="620" height="820" fill="#171f25"/>
+  <rect x="72" y="82" width="476" height="656" fill="#26343c"/>
+  <circle cx="310" cy="345" r="142" fill="#ee8c5b" opacity="0.9"/>
+  <path d="M72 585 C180 498 270 604 355 512 C440 420 498 474 548 420 L548 738 L72 738 Z" fill="#f3c66a" opacity="0.42"/>
+</svg>

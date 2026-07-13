@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="title desc">
+  <title id="title">Detail media placeholder</title>
+  <desc id="desc">Abstract detail placeholder with grid and diagonal shape.</desc>
+  <rect width="720" height="620" fill="#ece7dc"/>
+  <path d="M0 0 H720 V235 C565 310 412 184 260 260 C128 326 82 420 0 408 Z" fill="#15212b"/>
+  <path d="M118 122 H602 V500 H118 Z" fill="none" stroke="#a45734" stroke-width="8"/>
+  <path d="M118 500 L602 122" stroke="#64d4cf" stroke-width="14" opacity="0.72"/>
+</svg>

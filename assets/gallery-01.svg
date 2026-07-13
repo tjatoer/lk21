@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Wide media placeholder</title>
+  <desc id="desc">Abstract wide placeholder with light bands.</desc>
+  <rect width="900" height="620" fill="#202b31"/>
+  <rect x="76" y="78" width="748" height="464" fill="#30404a"/>
+  <path d="M76 390 C220 260 340 420 470 295 C610 160 704 285 824 190 L824 542 L76 542 Z" fill="#64d4cf" opacity="0.52"/>
+  <circle cx="675" cy="190" r="86" fill="#f3c66a"/>
+</svg>

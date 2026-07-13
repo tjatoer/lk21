@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract media background placeholder</title>
+  <desc id="desc">Layered abstract landscape with warm light and teal shadows.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#23323a"/>
+      <stop offset="0.45" stop-color="#132027"/>
+      <stop offset="1" stop-color="#0a0d10"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" x2="1">
+      <stop offset="0" stop-color="#f3c66a"/>
+      <stop offset="1" stop-color="#ee8c5b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <path d="M0 690 C250 580 390 680 620 580 C860 475 1010 535 1210 420 C1380 323 1480 330 1600 260 L1600 1000 L0 1000 Z" fill="#101820"/>
+  <path d="M0 795 C245 730 380 792 610 705 C880 602 1040 675 1270 548 C1400 475 1500 470 1600 425 L1600 1000 L0 1000 Z" fill="#182832"/>
+  <circle cx="1085" cy="330" r="142" fill="url(#sun)" opacity="0.92"/>
+  <path d="M142 280 L410 164 L695 300 L902 198 L1210 310 L1470 160" fill="none" stroke="#64d4cf" stroke-width="7" opacity="0.42"/>
+  <path d="M110 430 L420 336 L705 455 L965 308 L1272 456 L1518 310" fill="none" stroke="#f3c66a" stroke-width="4" opacity="0.34"/>
+</svg>
